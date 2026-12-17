@@ -242,3 +242,10 @@ FOMO訴求文章（3案、事実の範囲内）:
 - 2026-12-14 16:15〜16:19 復旧確認（自動、15:30頃の予定分）：SNS投稿作業チャットと本記録に対象4の復旧・デプロイ・記事URLや投稿開始の記録はなかった。ConoHa公式お知らせは終了日時「未定」のまま（追記は12/13 19:00〜21:00のメール送受信・メーリングリスト再開、Webメール継続中のみ）。ブログ https://arakithechnote.com/ はライブブラウザでも2回とも接続リセット（ERR_CONNECTION_RESET）で表示できず、PC買い替え記事の公開は確認できなかった。指示どおりみつさんへの報告はせず、同日2026-12-14 20:25頃に再確認する一回限りの予定（conoha-recovery-check-1214-evening）を入れた。その確認でも未復旧なら報告せず、既存の2026-12-15 09:23頃の確認チェーンに任せる。
 - 2026-12-14 20:25〜20:28 復旧確認（自動、同日20:20頃の再確認分）：SNS投稿作業チャットと本記録に対象4の復旧・デプロイ・記事URLや投稿開始の記録はなかった。ConoHa公式お知らせは終了日時「未定」のまま（追記は12/13 19:00〜21:00のメール送受信・メーリングリスト再開、Webメール継続中のみ）。ブログ https://arakithechnote.com/ はライブブラウザでも再読み込み含め接続リセット（ERR_CONNECTION_RESET）で表示できず、PC買い替え記事の公開は確認できなかった。指示どおりみつさんへの報告はせず、新たな確認予定も入れず、既存の2026-12-15 09:23頃の確認チェーン（pc-replacement-article-check-1215）に任せる。
 - 2026-12-15 20:32〜20:35 復旧確認（自動）：SNS投稿作業チャットと本記録に対象4の復旧・デプロイ・記事URLや投稿開始の記録はなかった。ブログ https://arakithechnote.com/ はライブブラウザで初回・再読み込みとも接続リセット（ERR_CONNECTION_RESET）で表示できず、PC買い替え記事とagent-skills-lecture記事の公開有無は確認できなかった。指示どおりみつさんへは報告せず、2026-12-16 09:20頃に最後の1回だけ確認する一回限りの予定（pc-replacement-article-check-1216-final）を入れた。その確認でも表示・公開が確認できなければSNS投稿作業チャットへ1回だけ報告して終了し、2026-12-17以降の自動確認は入れない。
+- 2026-12-17 21:52 みつさん指示で投稿実行（記事公開済み https://arakithechnote.com/blog/pc-replacement/ 、紹介文B＋FOMO C、YouTube ShortsはBuffer実投稿テスト）。起点21:54頃。
+  - Instagram Reels: https://www.instagram.com/reel/DhDOTGzpr_Q/ （公開・89.7秒、キャプション確認済み）
+  - YouTube Shorts（Buffer経由・実投稿テスト成功）: https://youtube.com/shorts/J-9JZyfAilY （タイトル「PCの買い替えは何年が目安？｜『まだ起動する』と『安全に使える』は別」、Buffer status sent）
+  - TikTok: https://www.tiktok.com/@sigeru.araki/video/7720260243107613958 （公開範囲「誰でも」、Studio・プロフィールで確認。サインインはGoogle＋メール本人確認）
+  - X即時（Buffer）: https://x.com/arakisigeru/status/2133546418103025942 （返信に記事URLのみ）
+  - X+6時間: 2026-12-18 03:54 Buffer予約済み（返信にShorts URLのみ）
+  - X FOMO+12時間: 2026-12-18 09:54 Buffer予約済み（返信に記事URLのみ）
