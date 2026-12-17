@@ -249,3 +249,4 @@ FOMO訴求文章（3案、事実の範囲内）:
   - X即時（Buffer）: https://x.com/arakisigeru/status/2133546418103025942 （返信に記事URLのみ）
   - X+6時間: 2026-12-18 03:54 Buffer予約済み（返信にShorts URLのみ）
   - X FOMO+12時間: 2026-12-18 09:54 Buffer予約済み（返信に記事URLのみ）
+- 2026-12-18 03:59頃 X手順5（+6時間）公開確認完了（自動確認）: Buffer予約投稿（2026-12-18 03:54 JST、dueAt 2026-12-17T18:54:00.000Z、X @arakisigeru チャンネル）は status sent で公開済み。本文「動画を公開しました／「まだ起動する」と「安全に使える」は別。OSサポート・部品寿命・修理可否から買い替え時期を考えます。」、返信にShorts URL https://youtube.com/shorts/J-9JZyfAilY のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2133636854171738205 （https://x.com/arakisigeru/status/2133636854171738205）。残りは手順6 FOMO（2026-12-18 09:54 Buffer予約済み、09:59確認予定）。
