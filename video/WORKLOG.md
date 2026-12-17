@@ -1,0 +1,66 @@
+# 作業記録（WORKLOG）
+
+荒木 TECH note 記事紹介動画の制作記録。プロジェクト置き場: `~/workspace/grok-build-video/`
+
+## 対象（2026-12-09 制作）
+
+- 記事: 「Cursorが『Grok Build』に改名された。何が変わり、何を確認すべきか」
+  - https://arakithechnote.com/blog/cursor-grok-build/
+- 形式: 縦型 9:16（1080×1920）/ 30fps / 49.0秒（1470フレーム）
+- 素材: ロゴ `logo_transparent.png`（1808×560 透過PNG）、BGM `bgm-deephouse-pads-108`（107.8秒 MP3）
+- 固定仕様: アウトロは 1秒 dip to black → ロゴが2秒でスライドアップ → 3秒保持。BGM は2秒フェードイン/1秒フェードアウト。最後のナレーションは「続きはブログ荒木テックノートをご覧ください」で固定
+
+## V1 制作（2026-12-09 17:49–18:26）
+
+1. **構成は Antigravity（Gemini 4 Hydrogen (High)）** に作らせた
+   - ブリーフ: `BRIEF.md` → 成果物: `PLAN.md`（49.0秒、7シーン、ナレーション257文字）
+   - agy の所要時間は約103秒
+2. **制作決定（みつさん確定）**: 効果音なし、ナレーションは TTS で作成
+3. **TTS**: spoken-audio の TTS でシーン別に生成（`public/narration/scene1.mp3`〜`scene7.mp3`）
+   - 英単語は読みを調整（例: カーソル、ティーユーアイ、エージェンツウィンドウ）。画面表記は原表記のまま
+   - Scene4 だけ尺が 0.16 秒はみ出したため ffmpeg `atempo=1.04` で調整（6.16秒→5.93秒）
+4. **実装の試行錯誤**: FCC（fcc-claude / Nemotron）に実装を任せたが、25分＋15分の2回ともタイムアウトで成果物なし
+   - 教訓: FCC は短い単発タスク向き。複数シーンの実装は任せない
+5. **直接実装** で完成: `src/GrokBuildVideo.tsx`（プロジェクトは `~/workspace/remotion-test`）
+   - ローカル描画: `out/grok-build.mp4`（1080×1920・49.0秒・4,536,052バイト）。静止画と音声を確認済み
+
+## GitHub Actions レンダリングの試行（2026-12-09 18:48–19:27）
+
+- みつさんの発案「構成は Antigravity、レンダリングは GitHub Actions」を検証
+- 新規公開リポジトリ **bazock000/remotion-gha-render**（https://github.com/bazock000/remotion-gha-render）
+  - `render.yml`: workflow_dispatch、composition 入力、日本語フォント対策に fonts-noto-cjk を導入、成果物は artifact `rendered-video`
+- run #1（GrokBuildVideo）: **成功**。全体1分43秒、Render ステップ1分4秒。成果物 3.72MB
+  - ダウンロードした mp4 はローカル描画とバイト数まで完全一致（4,536,052バイト）→ 描画の再現性を確認
+- ローカル（約2分）より速く、以後はこの分担を標準にする
+
+## V2 リメイク（2026-12-09 20:22–20:45）
+
+- みつさんの指摘: 「内容はまとまっているしアウトロも指示通りだが、シーン切り替えが多く、文字情報が多すぎて伝わりきらない。少ない文字数・大きい表示で伝える映像表現に」
+- ブリーフ `BRIEF2.md` を書き、Antigravity に PLAN とコードを一括で作らせた（約3分）
+  - 成果物: `PLAN2.md`、`src/GrokBuildV2.tsx`（コミット 231a6c6）
+  - 変更点は映像表現のみ。内容・ナレーション・BGM・アウトロは V1 のまま
+  - デザイン: 画面文字はキーワードだけ（見出し80〜108px、最小36px）、深いネイビー＋グリッドの共通空間、ライン/図解の描画アニメーション、チャプターごとのズーム/パン、まとめは結論を画面いっぱいに大きく
+- Actions run #2: 成功（全体2分8秒）。成果物 `gha-v2/GrokBuildV2.mp4`（12,023,620バイト）。フック/まとめ/アウトロの静止画を確認
+- みつさんの評価: 「すごく良くなった」。最後の修正指示は1点のみ
+  - **画面上部のタイムバー（プログレスライン）を消す** → `GrokBuildV2.tsx` の PersistentBackdrop から該当ブロックを削除（コミット 9b6f439）
+- Actions run #3: 成功（全体1分48秒）
+- **完成版**: `~/workspace/grok-build-video/final/GrokBuildV2.mp4`（1080×1920・49.003秒・12,083,120バイト）
+  - バーが消えたことを、みつさんのスクリーンショットと同じ場面の静止画で確認済み
+
+## 公開について
+
+- 公開手順と記録は `~/workspace/video-publishing/docs/`（PUBLISHING_WORKFLOW.md / PUBLISHING_WORKLOG.md）
+- 順番は YouTube Shorts → TikTok → Instagram Reels → X。1媒体ずつ、初回は投稿文の承認を得てから
+- **2026-12-09 20:45 時点: 動画は完成。公開はみつさんの指示待ち**（勝手に進めない）
+
+## ファイル一覧
+
+| ファイル | 内容 |
+|---|---|
+| `BRIEF.md` / `PLAN.md` | V1 のブリーフと Gemini の構成案 |
+| `BRIEF2.md` / `PLAN2.md` | V2 のブリーフと構成案（次回のブリーフの雛形は BRIEF2 がよい） |
+| `docs/WORKLOG.md` | 本ファイル |
+| `docs/AGY_PROCEDURE.md` | Antigravity への作業手順書（次回用） |
+| `final/GrokBuildV2.mp4` | 完成版 |
+| `gha/GrokBuildVideo.mp4` | V1 の Actions 描画版 |
+| `gha-v2/GrokBuildV2.mp4` | V2 初版（タイムバーあり） |
