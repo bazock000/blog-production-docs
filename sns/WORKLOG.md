@@ -256,7 +256,9 @@ FOMO訴求文章（3案、事実の範囲内）:
 - 記事: https://arakithechnote.com/blog/agent-skills-lecture/ （2026-12-18夕方公開）
 - 紹介文・FOMO共通: AnthropicがAIエージェントを殺した?二人のエンジニアが講演で語った内容とはどんなものだったのでしょうか。
 - Instagram Reels: https://www.instagram.com/reel/DhFdgqwzTev/ （公開確認済み）
-- YouTube Shorts（Buffer）: status errorで未投稿（2026-12-18 18:45）。みつさんの指示待ち、別経路投稿はしていない。X+6時間も保留。
+- YouTube Shorts（Buffer）: https://youtube.com/shorts/n196FWx10k0 （2026-12-18 18:45はstatus errorで未投稿。原因はBuffer表示「The daily posting limit for this channel has been reached!」。みつさんの指示で同日22:06にBufferで再試行し、status sentで公開。タイトル「AnthropicがAIエージェントを殺した?｜エージェントを作るな、スキルを作れ」）
+- X+6時間（Buffer、Shorts公開直後に即時投稿）: https://x.com/arakisigeru/status/2133911854128742872 （2026-12-18 22:06、本文「動画を公開しました」＋紹介文、返信にShorts URLのみ）
 - TikTok: https://www.tiktok.com/@sigeru.araki/video/7720578711325592833 （公開範囲「誰でも」、Studio確認済み）
 - X即時（Buffer）: https://x.com/arakisigeru/status/2133861295095009656 （返信に記事URLのみ）
 - X FOMO+12時間: 2026-12-19 06:45 Buffer予約済み（返信に記事URLのみ）
+- みつさん決定（2026-12-18 18:52）: 22時過ぎのBuffer再試行でYouTube Shortsを公開できたら、明日のブログ記事公開は22時にする（Buffer YouTubeの1日1本制限に合わせる）。
