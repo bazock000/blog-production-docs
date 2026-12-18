@@ -260,5 +260,6 @@ FOMO訴求文章（3案、事実の範囲内）:
 - X+6時間（Buffer、Shorts公開直後に即時投稿）: https://x.com/arakisigeru/status/2133911854128742872 （2026-12-18 22:06、本文「動画を公開しました」＋紹介文、返信にShorts URLのみ）
 - TikTok: https://www.tiktok.com/@sigeru.araki/video/7720578711325592833 （公開範囲「誰でも」、Studio確認済み）
 - X即時（Buffer）: https://x.com/arakisigeru/status/2133861295095009656 （返信に記事URLのみ）
-- X FOMO+12時間: 2026-12-19 06:45 Buffer予約済み（返信に記事URLのみ）
+- X FOMO+12時間（Buffer）: https://x.com/arakisigeru/status/2134042282818945227 （2026-12-19 06:45、返信に記事URLのみ）
 - みつさん決定（2026-12-18 18:52）: 22時過ぎのBuffer再試行でYouTube Shortsを公開できたら、明日のブログ記事公開は22時にする（Buffer YouTubeの1日1本制限に合わせる）。
+- 2026-12-19 06:50頃 X FOMO（+12時間）公開確認完了（自動確認）: Buffer予約投稿（2026-12-19 06:45 JST、dueAt 2026-12-18T21:45:00.000Z、X @arakisigeru チャンネル）は status sent で公開済み。本文「AnthropicがAIエージェントを殺した?二人のエンジニアが講演で語った内容とはどんなものだったのでしょうか。」、返信に記事URL https://arakithechnote.com/blog/agent-skills-lecture/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134042282818945227 （https://x.com/arakisigeru/status/2134042282818945227）。これで対象5（agent-skills-lecture縦型動画）の全SNS投稿（Instagram Reels／YouTube Shorts／TikTok／X即時・+6時間・FOMO）がそろい、完了した。
