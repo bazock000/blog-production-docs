@@ -251,3 +251,12 @@ FOMO訴求文章（3案、事実の範囲内）:
   - X FOMO+12時間: 2026-12-18 09:54 Buffer予約済み（返信に記事URLのみ）
 - 2026-12-18 03:59頃 X手順5（+6時間）公開確認完了（自動確認）: Buffer予約投稿（2026-12-18 03:54 JST、dueAt 2026-12-17T18:54:00.000Z、X @arakisigeru チャンネル）は status sent で公開済み。本文「動画を公開しました／「まだ起動する」と「安全に使える」は別。OSサポート・部品寿命・修理可否から買い替え時期を考えます。」、返信にShorts URL https://youtube.com/shorts/J-9JZyfAilY のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2133636854171738205 （https://x.com/arakisigeru/status/2133636854171738205）。残りは手順6 FOMO（2026-12-18 09:54 Buffer予約済み、09:59確認予定）。
 - 2026-12-18 09:59頃 X手順6 FOMO（+12時間）公開確認完了（自動確認）: Buffer予約投稿（2026-12-18 09:54 JST、dueAt 2026-12-18T00:54:00.000Z、X @arakisigeru チャンネル）は status sent で公開済み。本文「バッテリー最大容量80%未満は交換・買い替え検討の目安。今のPC、何年目か一度チェックを。」、返信に記事URL https://arakithechnote.com/blog/pc-replacement/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2133727448449601682 （https://x.com/arakisigeru/status/2133727448449601682）。これで対象4（PC買い替え縦型動画）の全投稿（Instagram Reels／YouTube Shorts／TikTok／X即時・+6時間・FOMO）がそろい、完了した。
+
+## 対象5：agent-skills-lecture縦型動画（2026-12-18）
+- 記事: https://arakithechnote.com/blog/agent-skills-lecture/ （2026-12-18夕方公開）
+- 紹介文・FOMO共通: AnthropicがAIエージェントを殺した?二人のエンジニアが講演で語った内容とはどんなものだったのでしょうか。
+- Instagram Reels: https://www.instagram.com/reel/DhFdgqwzTev/ （公開確認済み）
+- YouTube Shorts（Buffer）: status errorで未投稿（2026-12-18 18:45）。みつさんの指示待ち、別経路投稿はしていない。X+6時間も保留。
+- TikTok: https://www.tiktok.com/@sigeru.araki/video/7720578711325592833 （公開範囲「誰でも」、Studio確認済み）
+- X即時（Buffer）: https://x.com/arakisigeru/status/2133861295095009656 （返信に記事URLのみ）
+- X FOMO+12時間: 2026-12-19 06:45 Buffer予約済み（返信に記事URLのみ）
