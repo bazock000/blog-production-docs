@@ -64,3 +64,13 @@
 | `final/GrokBuildV2.mp4` | 完成版 |
 | `gha/GrokBuildVideo.mp4` | V1 の Actions 描画版 |
 | `gha-v2/GrokBuildV2.mp4` | V2 初版（タイムバーあり） |
+
+## Google他社AI Workspace接続制限 縦型動画（2026-12-18制作・完成承認）
+
+- 対象記事: 「Googleが他社AIのWorkspace接続を制限へ。2027年から何が変わるのか」（未公開）
+- 形式: 縦型 1080×1920 / 30fps / 全6シーン（本編5＋アウトロ）/ 総尺80.533秒。段階確認制（サムネ→全体構成→残りのシーン）
+- 段階1サムネ: 上半分「Googleが／他社AIの接続を／制限へ」（「制限へ」はアンバーで少し大きく強調）、下半分は公式窓口ゲートに集約される光のラインとAIロボット、脇道は遮断。agy実装、2026-12-18 15:34にみつさん承認。Scene 1は以降変更禁止
+- 段階2全体構成: クラウドブラウザでChatGPTに構成案を作成させ、銀次が記事の事実と照合（日付・公式MCP/gwscli・承認ルール一致。Scene 1の動き演出は削除、アウトロは固定ロゴ仕様に修正）。Notionに出力し、みつさん編集版（Scene 1「2027年2月から」、Scene 2「公式CLI」）を正本とした
+- 段階3残りのシーン: agy実装（Remotion Best PracticesとDESIGN_RULES.mdを読ませた。週間枠87%→68%、リセット2026-12-23 17:50 JST）。ナレーションは男性Helio固定（--voice avocado_v2:MAI_03 --language ja、全シーン生成結果voice確認済み）。実測が目安55秒を超えたため速度で詰めず総尺80.533秒に延長。BGMフェード・ダッキング、アウトロ固定6秒、上部タイムバーなし、frame=0は承認済みサムネと一致、still目視確認済み
+- 完成承認: 2026-12-18 16:00、みつさんが完成承認。完成版 `~/workspace/grok-build-video/google-workspace-ai-access-vertical/final/GoogleWorkspaceAiAccessVertical.mp4`（12,047,279バイト）。個別記録は同フォルダのWORKLOG.md
+- 記事は未公開。SNS投稿は記事公開後、みつさんの文選択・投稿指示待ち
