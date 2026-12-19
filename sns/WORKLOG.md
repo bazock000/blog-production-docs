@@ -273,5 +273,7 @@ FOMO訴求文章（3案、事実の範囲内）:
 - Instagram Reels: https://www.instagram.com/reel/DhG4WpZTFVa/
 - X即時（Buffer）: https://x.com/arakisigeru/status/2134061563048792126 （返信に記事URLのみ）
 - X FOMO（Buffer予約）: 2026-12-19 11:00 JST（post id 6b25bb34ce33402916ed362a、返信に記事URLのみ）
-- YouTube Shorts／TikTok: クラウドブラウザ投稿を実行中と報告されたがURL未取得。2026-12-19 10:13頃に公開ページ・検索で確認した範囲では該当動画は見つからず、未投稿の可能性が高い（検索反映遅れの可能性は残るため、投稿前に各アカウントの投稿一覧で重複確認が必要）。
-- 残り: YouTube Shorts（クラウドブラウザ直接投稿、タイトル「Googleが他社AIの接続を制限へ｜2027年から何が変わるのか」、説明は共通キャプション）、TikTok（クラウドブラウザ、Googleサインイン、共通キャプション、公開範囲「誰でも」）、Shorts公開後にX+6時間（本文「動画を公開しました」＋紹介文C、返信にShorts URLのみ）をBufferで13:00予約（過ぎていたら即時）。
+- YouTube Shorts: https://youtube.com/shorts/vrxOXMt6onU
+- TikTok: https://www.tiktok.com/@sigeru.araki/video/7720783942311218433
+- 2026-12-19 11:05頃 X FOMO公開確認完了（自動確認）: Buffer予約投稿（2026-12-19 11:00 JST、dueAt 2026-12-19T02:00:00.000Z、post id 6b25bb34ce33402916ed362a、X @arakisigeru チャンネル）は status sent で公開済み。本文「派生データの保存は最長30日、学習利用は禁止。AI連携のルールが大きく変わる前に、要点を押さえておきましょう。」、返信に記事URL https://arakithechnote.com/blog/google-workspace-ai-access/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134106524968538174 （https://x.com/arakisigeru/status/2134106524968538174）。
+- 残り: Shorts公開後にX+6時間（本文「動画を公開しました」＋紹介文C、返信にShorts URLのみ）をBufferで13:00予約（過ぎていたら即時）。
