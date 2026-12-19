@@ -263,3 +263,15 @@ FOMO訴求文章（3案、事実の範囲内）:
 - X FOMO+12時間（Buffer）: https://x.com/arakisigeru/status/2134042282818945227 （2026-12-19 06:45、返信に記事URLのみ）
 - みつさん決定（2026-12-18 18:52）: 22時過ぎのBuffer再試行でYouTube Shortsを公開できたら、明日のブログ記事公開は22時にする（Buffer YouTubeの1日1本制限に合わせる）。
 - 2026-12-19 06:50頃 X FOMO（+12時間）公開確認完了（自動確認）: Buffer予約投稿（2026-12-19 06:45 JST、dueAt 2026-12-18T21:45:00.000Z、X @arakisigeru チャンネル）は status sent で公開済み。本文「AnthropicがAIエージェントを殺した?二人のエンジニアが講演で語った内容とはどんなものだったのでしょうか。」、返信に記事URL https://arakithechnote.com/blog/agent-skills-lecture/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134042282818945227 （https://x.com/arakisigeru/status/2134042282818945227）。これで対象5（agent-skills-lecture縦型動画）の全SNS投稿（Instagram Reels／YouTube Shorts／TikTok／X即時・+6時間・FOMO）がそろい、完了した。
+
+## 対象6：Google他社AI Workspace接続制限 縦型動画（2026-12-19）
+
+- 記事: https://arakithechnote.com/blog/google-workspace-ai-access/ （2026-12-19 07:00公開）
+- 動画: `~/workspace/video-publishing/GoogleWorkspaceAiAccessVertical.mp4`（80.5秒、サムネ「Googleが／他社AIの接続を／制限へ」）、カバー `~/workspace/video-publishing/google-workspace-frame-0.png`
+- 紹介文C: 「AIがドライブのファイルを見つけられない」ケースが出てくる理由とは。Googleの接続ルール変更を分かりやすく解説します。
+- FOMO C: 派生データの保存は最長30日、学習利用は禁止。AI連携のルールが大きく変わる前に、要点を押さえておきましょう。
+- Instagram Reels: https://www.instagram.com/reel/DhG4WpZTFVa/
+- X即時（Buffer）: https://x.com/arakisigeru/status/2134061563048792126 （返信に記事URLのみ）
+- X FOMO（Buffer予約）: 2026-12-19 11:00 JST（post id 6b25bb34ce33402916ed362a、返信に記事URLのみ）
+- YouTube Shorts／TikTok: クラウドブラウザ投稿を実行中と報告されたがURL未取得。2026-12-19 10:13頃に公開ページ・検索で確認した範囲では該当動画は見つからず、未投稿の可能性が高い（検索反映遅れの可能性は残るため、投稿前に各アカウントの投稿一覧で重複確認が必要）。
+- 残り: YouTube Shorts（クラウドブラウザ直接投稿、タイトル「Googleが他社AIの接続を制限へ｜2027年から何が変わるのか」、説明は共通キャプション）、TikTok（クラウドブラウザ、Googleサインイン、共通キャプション、公開範囲「誰でも」）、Shorts公開後にX+6時間（本文「動画を公開しました」＋紹介文C、返信にShorts URLのみ）をBufferで13:00予約（過ぎていたら即時）。
