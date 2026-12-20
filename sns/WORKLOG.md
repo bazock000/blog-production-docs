@@ -278,3 +278,16 @@ FOMO訴求文章（3案、事実の範囲内）:
 - 2026-12-19 11:05頃 X FOMO公開確認完了（自動確認）: Buffer予約投稿（2026-12-19 11:00 JST、dueAt 2026-12-19T02:00:00.000Z、post id 6b25bb34ce33402916ed362a、X @arakisigeru チャンネル）は status sent で公開済み。本文「派生データの保存は最長30日、学習利用は禁止。AI連携のルールが大きく変わる前に、要点を押さえておきましょう。」、返信に記事URL https://arakithechnote.com/blog/google-workspace-ai-access/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134106524968538174 （https://x.com/arakisigeru/status/2134106524968538174）。
 - X+6時間（Buffer予約）: 2026-12-19 13:00 JST（post id 6b25e54df769fff1151e1dc4、本文「動画を公開しました」＋紹介文C、返信にShorts https://youtube.com/shorts/vrxOXMt6onU のみ）
 - 2026-12-19 13:05頃 X+6時間公開確認完了（自動確認）: Buffer予約投稿（2026-12-19 13:00 JST、dueAt 2026-12-19T04:00:00.000Z、post id 6b25e54df769fff1151e1dc4、X @arakisigeru チャンネル）は status sent で公開済み。本文「動画を公開しました／「AIがドライブのファイルを見つけられない」ケースが出てくる理由とは。Googleの接続ルール変更を分かりやすく解説します。」、返信にShorts URL https://youtube.com/shorts/vrxOXMt6onU のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134136716281725134 （https://x.com/arakisigeru/status/2134136716281725134）。これで対象6（Google他社AI Workspace接続制限 縦型動画）の全SNS投稿（Instagram Reels／YouTube Shorts／TikTok／X即時・FOMO・+6時間）がそろい、完了した。
+
+## 対象7: PC価格ウォッチ（2026-12-21公開予定）
+- 記事: メモリもSSDも高い今、PCは買い時か待ち時か？2026年12月の価格動向
+- 動画: 79.6秒、2026-12-20完成承認済み
+- 紹介文（みつさん決定 2026-12-20）: 「今買うべきか、待つべきか」メモリ・SSD価格の現在地と、メーカーと予測会社で割れる見通しについて解説しました。
+- FOMO（みつさん決定 2026-12-20）: DDR5メモリは約8.2倍、SSDも約2〜3倍。PCパーツの値上がりは今後もつづくのでしょうか。
+- 記事公開: 2026-12-21 07:32頃 https://arakithechnote.com/blog/pc-price-watch/ （GitHub bazock000/arakithechnote コミット30b41d1、トップ・記事一覧13件・カテゴリ/タグ・rss更新、表示200確認。カテゴリはテクノロジー、タグはPC買い替え・調査。アフィリエイト枠はAdSense審査中のため非表示のまま）
+- Instagram Reels: https://www.instagram.com/reel/DhL_HqWTA-r/ （公開・79.6秒、キャプション確認済み）
+- X即時（Buffer）: https://x.com/arakisigeru/status/2134779622080299379 （返信に記事URLのみ、status sent）
+- YouTube Shorts（Buffer）: https://youtube.com/shorts/ZcnYJ-7twLI （タイトル「メモリもSSDも高い今、PCは買い時か待ち時か？｜2026年12月の価格動向」、Buffer status sent）
+- TikTok: https://www.tiktok.com/@sigeru.araki/video/7721520646697585940 （公開範囲「誰でも」、Studio・公開URLで確認。投稿直後は審査中で自分のみ→誰でもに変更）
+- X FOMO（Buffer予約）: 2026-12-21 11:00 JST（post id 6b285857f2c012c1b7878285、返信に記事URLのみ）
+- X+6時間（Buffer予約）: 2026-12-21 13:00 JST（post id 6b285857e5e3a1422b3036a4、本文「動画を公開しました」＋紹介文、返信にShorts https://youtube.com/shorts/ZcnYJ-7twLI のみ）
