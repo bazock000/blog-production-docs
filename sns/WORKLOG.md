@@ -293,3 +293,13 @@ FOMO訴求文章（3案、事実の範囲内）:
 - X+6時間（Buffer予約）: 2026-12-21 13:00 JST（post id 6b285857e5e3a1422b3036a4、本文「動画を公開しました」＋紹介文、返信にShorts https://youtube.com/shorts/ZcnYJ-7twLI のみ）
 - 2026-12-21 11:05頃 X FOMO公開確認完了（自動確認）: Buffer予約投稿（2026-12-21 11:00 JST、dueAt 2026-12-21T02:00:00.000Z、post id 6b285857f2c012c1b7878285、X @arakisigeru チャンネル）は status sent で公開済み。本文「DDR5メモリは約8.2倍、SSDも約2〜3倍。PCパーツの値上がりは今後もつづくのでしょうか。」、返信に記事URL https://arakithechnote.com/blog/pc-price-watch/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134831302083756322 （https://x.com/arakisigeru/status/2134831302083756322）。残りはX+6時間（2026-12-21 13:00 Buffer予約済み）。
 - 2026-12-21 13:05頃 X+6時間公開確認完了（自動確認）: Buffer予約投稿（2026-12-21 13:00 JST、dueAt 2026-12-21T04:00:00.000Z、post id 6b285857e5e3a1422b3036a4、X @arakisigeru チャンネル）は status sent で公開済み。本文「動画を公開しました／「今買うべきか、待つべきか」メモリ・SSD価格の現在地と、メーカーと予測会社で割れる見通しについて解説しました。」、返信にShorts URL https://youtube.com/shorts/ZcnYJ-7twLI のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2134861560577188141 （https://x.com/arakisigeru/status/2134861560577188141）。11:00のX FOMO（post id 6b285857f2c012c1b7878285）も status sent・externalLink https://x.com/2088613532246114304/status/2134831302083756322 で、公開確認結果は上記に記録済みであることを再確認した。これで対象7（PC価格ウォッチ）の全SNS投稿（記事・Instagram Reels／YouTube Shorts／TikTok／X即時・FOMO・+6時間）がそろい、完了した。
+
+## 手順の確立経緯（2026-12-22 手順書整理で移管）
+
+- 元資料はみつさん提供 `SNS____20261210.txt`（2026-12-10受領）。当初は「銀次の担当は動画作成までで、公開（投稿）は行わない」（2026-12-09決定）だったが、本手順で投稿作業を銀次の担当とし、みつさんが投稿文を選び最終文を決めて投稿を指示してから行う形にした。
+- X投稿の第一経路は2026-12-12にBufferへ切り替えた（対象3で即時・予約・深夜FOMOの成功を確認。投稿URLは本記録の対象3欄）。Bufferが使えない場合のみスマートフォンのブラウザへフォールバックする。
+- YouTube ShortsのBuffer投稿は、BufferにYouTubeチャンネル「sigeru araki」を接続して準備した。Buffer経由は実質1日1本で、上限に当たる場合は代替経路を提示する。
+- TikTokは保存済みパスワードを使わず、Googleアカウント araki.sigeru.on.the.road@gmail.com でサインインする。
+- 対象アカウントの確認経緯：Instagram @araki.sigeru は接続済み、TikTok @sigeru.araki が正しいアカウント（旧記載の @arakisigeru は誤り）。
+
+- 2026-12-22：手順書整理を実施。FOMO投稿の時刻は固定せず、その都度みつさんに確認して決める形に改めた（みつさん決定）。+6時間投稿は公開6時間後のまま。
