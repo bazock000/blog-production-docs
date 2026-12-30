@@ -309,3 +309,10 @@ FOMO訴求文章（3案、事実の範囲内）:
 - 動画: 71.317秒、2026-12-30完成承認済み
 - 投稿文（みつさん決定 2026-12-30）: 「KICKのKPP終了」って本当？ブログにまとめました。 結論、噂は誤解で、KPPは維持されます。 ただ、2027年はKPPにかける予算の増額見送りの代わりに「サブスク文化」と「高速実験」へ舵を切る流れ。
 - FOMO（みつさん決定 2026-12-30）: 配信やXのコメントだけ見て「KPP終わるんだ」で止まってる人、たぶん多い。 一次情報のズレと2027年の打ち手3つ、70秒動画＋記事で回収できます。出遅れたくない人はチェック👇
+- 記事公開: 2026-12-31 08:30頃 https://arakithechnote.com/blog/kick-kpp-eddie/ （GitHub bazock000/arakithechnote コミットb9f8069、トップ・記事一覧14件・カテゴリ「テクノロジー」・タグ「KICK」「配信」新設・rss更新、表示確認済み。アフィリエイト枠は既存記事と同じ配置）
+- X即時（Buffer）: https://x.com/arakisigeru/status/2138417571409834432 （返信に記事URLのみ、status sent）
+- X FOMO（Buffer予約）: 2026-12-31 12:00 JST（post id 6b35942f2d966fc1e3e33a59、返信に記事URLのみ。みつさん決定）
+- Instagram Reels: 承認が下りず未投稿（再試行はみつさん指示待ち）
+- YouTube Shorts: Bufferが「Automatic publishing to YouTube is not available on the Free plan right now」と返し未投稿。クラウドブラウザ投稿が必要（親エージェント引き継ぎ）
+- TikTok: クラウドブラウザ投稿が必要（親エージェント引き継ぎ）
+- X+6時間: Shorts URL取得後に14:30頃でBuffer予約予定
