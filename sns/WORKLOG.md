@@ -316,3 +316,7 @@ FOMO訴求文章（3案、事実の範囲内）:
 - YouTube Shorts: Bufferが「Automatic publishing to YouTube is not available on the Free plan right now」と返し未投稿。クラウドブラウザ投稿が必要（親エージェント引き継ぎ）
 - TikTok: クラウドブラウザ投稿が必要（親エージェント引き継ぎ）
 - X+6時間: Shorts URL取得後に14:30頃でBuffer予約予定
+- Instagram Reels: https://www.instagram.com/reel/Dhl1yTrsHKs/ （2026-12-31 08:33、公開確認済み）
+- YouTube Shorts: https://youtube.com/shorts/WeVVXTJCh9k （Buffer無料プランで自動投稿不可のためクラウドブラウザ直接投稿、著作権チェック問題なし）
+- TikTok: https://www.tiktok.com/@sigeru.araki/video/7725244438678686996 （公開範囲「誰でも」確認済み）
+- X+6時間: 2026-12-31 14:30 Buffer予約済み（post id 6b35951f2d966fc1e3e393e5、返信にShorts URLのみ）。公開確認cron sns-kick-kpp-plus6-check-1435
