@@ -320,3 +320,4 @@ FOMO訴求文章（3案、事実の範囲内）:
 - YouTube Shorts: https://youtube.com/shorts/WeVVXTJCh9k （Buffer無料プランで自動投稿不可のためクラウドブラウザ直接投稿、著作権チェック問題なし）
 - TikTok: https://www.tiktok.com/@sigeru.araki/video/7725244438678686996 （公開範囲「誰でも」確認済み）
 - X+6時間: 2026-12-31 14:30 Buffer予約済み（post id 6b35951f2d966fc1e3e393e5、返信にShorts URLのみ）。公開確認cron sns-kick-kpp-plus6-check-1435
+- 2026-12-31 12:05頃 X FOMO公開確認完了（自動確認）: Buffer予約投稿（2026-12-31 12:00 JST、dueAt 2026-12-31T03:00:00.000Z、post id 6b35942f2d966fc1e3e33a59、X @arakisigeru チャンネル）は status sent で公開済み。本文「配信やXのコメントだけ見て「KPP終わるんだ」で止まってる人、たぶん多い。 一次情報のズレと2027年の打ち手3つ、70秒動画＋記事で回収できます。出遅れたくない人はチェック👇」、返信に記事URL https://arakithechnote.com/blog/kick-kpp-eddie/ のみ（スレッド形式で予約）。X URL（Buffer externalLink）: https://x.com/2088613532246114304/status/2138470230993019304 （https://x.com/arakisigeru/status/2138470230993019304）。残りはX+6時間（2026-12-31 14:30 Buffer予約済み、14:35確認予定）。
